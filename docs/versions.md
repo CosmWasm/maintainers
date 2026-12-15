@@ -7,17 +7,41 @@ sidebar_position: 25
 
 :::note[Legend]
 
-- **Date** - release date,
-- **wasmd** - version of the _**[wasmd]**_ component,
-- **wasmvm** - version of the _**[wasmvm]**_ component,
-- **std** - version of the _**[cosmwasm-std]**_ component,
-- **SDK** - version of the _**[Cosmos SDK]**_ component,
-- **IBC** - version of the _**[IBC]**_ component.
-- **wasmer** - version of the _**[wasmer]**_ component.
+- **Date** - Release date,
+- **wasmd** - Version of the _[wasmd]_ component,
+- **wasmvm** - Version of the _[wasmvm]_ component,
+- **std** - Version of the _[cosmwasm-std]_ component,
+- **SDK** - Version of the _[Cosmos SDK]_ component,
+- **IBC** - Version of the _[IBC]_ component.
+- **wasmer** - Version of the _[Wasmer Singlepass]_ component.
 
 :::
 
 ## Supported versions
+
+### `0.80.x` series
+
+|    Date    |  wasmd  | wasmvm  |   std   |   SDK   |   IBC   | wasmer | 
+|:----------:|:-------:|:-------:|:-------:|:-------:|:-------:|:------:|
+| 2026-12-14 | v0.80.0 | v3.0.10 | v3.0.12 | v0.55.2 | v11.3.0 | =7.6.0 |
+
+:::info[Accepted changes]
+
+- wasmvm v3.0.**x** `patches`
+- std v3.0.**x** `patches`
+- SDK v0.55.**x** `patches`
+- IBC v11.3.**x** `patches`
+
+:::
+
+:::tip[Rust versions]
+
+|           |    min     |    max     |
+|-----------|:----------:|:----------:|
+| packages  | **1.82.0** |    n/a     |
+| contracts | **1.82.0** | **1.82.0** |
+
+:::
 
 ### `0.70.x` series
 
@@ -30,7 +54,7 @@ sidebar_position: 25
 - wasmvm v3.0.**x** `patches`
 - std v3.0.**x** `patches`
 - SDK v0.54.**x** `patches`
-- IBC v11.0.**x** `patches`
+- IBC v11.2.**x** `patches`
 
 :::
 
@@ -75,10 +99,10 @@ sidebar_position: 25
 
 :::info[Accepted changes]
 
-- wasmvm v2.**x**.**x** `features` `patches` 
-- std v2.**x**.**x** `features` `patches`
+- wasmvm v2.3.**x** `patches` 
+- std v2.3.**x** `patches`
 - SDK v0.53.**x** `patches`
-- IBC v10.0.**x** `patches`
+- IBC v10.5.**x** `patches`
 
 :::
 
@@ -215,4 +239,4 @@ cat packages/vm/Cargo.toml | grep -E '^wasmer ='
 [cosmwasm-std]: https://github.com/CosmWasm/cosmwasm/tree/main/packages/std
 [Cosmos SDK]: https://github.com/cosmos/cosmos-sdk
 [IBC]: https://github.com/cosmos/ibc-go
-[wasmer]: https://crates.io/crates/wasmer
+[Wasmer Singlepass]: https://crates.io/crates/wasmer
